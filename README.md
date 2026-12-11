@@ -77,7 +77,7 @@ single `AIService` gateway (never a vendor SDK in a controller): emergency
 classification, summarization, structured extraction and request normalization
 with a structured input/output contract, bounded prompts, timeout + HTTP error
 handling, safe JSON parsing (fences and chat envelopes tolerated),
-allow-listed field validation, clamped confidence and redacted logging.
+allow-listed field validatin, clamped confidence and redacted logging.
 Nothing is a dependency: with no key, or on timeout/outage/malformed JSON, the
 service returns a deterministic keyword fallback and the endpoints still
 respond **200** so the emergency workflow never blocks. PriorityService stays
